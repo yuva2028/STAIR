@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+numpy
+rank-bm25
+requests
+sentence-transformers

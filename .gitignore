@@ -1,0 +1,28 @@
+# Python environments and bytecode
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node and frontend build artifacts
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+.vite/
+
+# Environment and local secrets (preserve templates)
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db

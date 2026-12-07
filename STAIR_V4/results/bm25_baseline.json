@@ -1,0 +1,2120 @@
+{
+  "metrics": {
+    "recall@1": 0.2972972972972973,
+    "recall@3": 0.5315315315315315,
+    "recall@5": 0.5855855855855856,
+    "recall@10": 0.6306306306306306
+  },
+  "mrr": 0.4208708708708709,
+  "results": [
+    {
+      "question_id": "stair_q_00002",
+      "query": "What happens when you have questions on any section of the book?",
+      "target_id": "sec_0001_preface",
+      "target_title": "Preface",
+      "predictions": [
+        "sec_0148_concise_implementation",
+        "sec_0753_editing_the_book_and_push",
+        "sec_0001_preface",
+        "sec_0069_biology",
+        "sec_0176_fairness_accountability_and_transpar",
+        "sec_0010_classification",
+        "sec_0392_scalar_functions",
+        "sec_0744_using_google_colab",
+        "sec_0017_reinforcement_learning",
+        "sec_0743_closing_unused_instances"
+      ],
+      "target_rank": 3
+    },
+    {
+      "question_id": "stair_q_00010",
+      "query": "What happens when wehave more than two possible classes?",
+      "target_id": "sec_0010_classification",
+      "target_title": "Classification",
+      "predictions": [
+        "sec_0386_an_ill_conditioned_problem",
+        "sec_0250_function_classes",
+        "sec_0148_concise_implementation",
+        "sec_0095_model_prediction_and_evaluation",
+        "sec_0677_standard_deviations",
+        "sec_0023_operations",
+        "sec_0466_bounding_box_prediction_layer",
+        "sec_0467_concatenating_predictions_for_multip",
+        "sec_0387_the_momentum_method",
+        "sec_0465_class_prediction_layer"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00011",
+      "query": "Why is the classifier important in this context?",
+      "target_id": "sec_0010_classification",
+      "target_title": "Classification",
+      "predictions": [
+        "sec_0550_putting_all_things_together",
+        "sec_0011_tagging",
+        "sec_0665_a_little_matrix_calculus",
+        "sec_0650_an_observation",
+        "sec_0649_relating_back_to_eigenvectors",
+        "sec_0010_classification",
+        "sec_0544_from_context_independent_to_context",
+        "sec_0012_search",
+        "sec_0249_controversy",
+        "sec_0696_training"
+      ],
+      "target_rank": 6
+    },
+    {
+      "question_id": "stair_q_00015",
+      "query": "How does Recommender Systems Recommender systems work?",
+      "target_id": "sec_0012_search",
+      "target_title": "Search",
+      "predictions": [
+        "sec_0587_collaborative_filtering",
+        "sec_0589_recommendation_tasks",
+        "sec_0588_explicit_feedback_and_implicit_feedb",
+        "sec_0603_hinge_loss_and_its_implementation",
+        "sec_0613_train_the_model",
+        "sec_0609_model_architectures",
+        "sec_0614_an_online_advertising_dataset",
+        "sec_0611_sequential_dataset_with_negative_sam",
+        "sec_0598_model",
+        "sec_0602_bayesian_personalized_ranking_loss_a"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00017",
+      "query": "How does Thegoal work?",
+      "target_id": "sec_0013_recommender_systems",
+      "target_title": "Recommender Systems",
+      "predictions": [
+        "sec_0432_splitting_the_problem",
+        "sec_0181_training",
+        "sec_0704_test_statistic",
+        "sec_0705_p_value",
+        "sec_0707_general_steps_of_hypothesis_testing",
+        "sec_0706_one_side_test_and_two_sided_test",
+        "sec_0397_concise_implementation",
+        "sec_0210_the_cross_correlation_operation",
+        "sec_0452_fine_tuning_the_model",
+        "sec_0702_statistical_significance"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00019",
+      "query": "What motivates the design or use of the number of inputs and?",
+      "target_id": "sec_0014_sequence_learning",
+      "target_title": "Sequence Learning",
+      "predictions": [
+        "sec_0330_queries_keys_and_values",
+        "sec_0148_concise_implementation",
+        "sec_0432_splitting_the_problem",
+        "sec_0021_characteristics",
+        "sec_0014_sequence_learning",
+        "sec_0009_regression",
+        "sec_0004_a_motivating_example",
+        "sec_0415_serialization",
+        "sec_0320_encoder",
+        "sec_0544_from_context_independent_to_context"
+      ],
+      "target_rank": 5
+    },
+    {
+      "question_id": "stair_q_00021",
+      "query": "What is the core mechanism behind Below?",
+      "target_id": "sec_0014_sequence_learning",
+      "target_title": "Sequence Learning",
+      "predictions": [
+        "sec_0024_broadcasting_mechanism",
+        "sec_0428_cache",
+        "sec_0444_key_value_stores",
+        "sec_0227_missing_ingredient_hardware",
+        "sec_0005_data",
+        "sec_0403_the_algorithm",
+        "sec_0429_gpus_and_other_accelerators",
+        "sec_0409_multi_factor_scheduler",
+        "sec_0196_layers_without_parameters",
+        "sec_0100_defining_the_softmax_operation"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00022",
+      "query": "How does the input work?",
+      "target_id": "sec_0015_unsupervised_and_self_supervised_lea",
+      "target_title": "Unsupervised and Self-Supervised Learning",
+      "predictions": [
+        "sec_0432_splitting_the_problem",
+        "sec_0210_the_cross_correlation_operation",
+        "sec_0181_training",
+        "sec_0647_eigenvectors_as_long_term_behavior",
+        "sec_0648_behavior_on_random_data",
+        "sec_0598_model",
+        "sec_0251_residual_blocks",
+        "sec_0079_defining_the_model",
+        "sec_0144_dropout_in_practice",
+        "sec_0068_neural_network_diagram"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00025",
+      "query": "What specific behavior is exhibited by trajectories of a ball?",
+      "target_id": "sec_0016_interacting_with_an_environment",
+      "target_title": "Interacting with an Environment",
+      "predictions": [
+        "sec_0016_interacting_with_an_environment",
+        "sec_0366_lagrangian",
+        "sec_0367_penalties",
+        "sec_0647_eigenvectors_as_long_term_behavior",
+        "sec_0648_behavior_on_random_data",
+        "sec_0368_projections",
+        "sec_0018_roots",
+        "sec_0060_finding_the_usage_of_specific_functi",
+        "sec_0059_finding_all_the_functions_and_classe",
+        "sec_0004_a_motivating_example"
+      ],
+      "target_rank": 1
+    },
+    {
+      "question_id": "stair_q_00026",
+      "query": "How does upside work?",
+      "target_id": "sec_0017_reinforcement_learning",
+      "target_title": "Reinforcement Learning",
+      "predictions": [
+        "sec_0432_splitting_the_problem",
+        "sec_0017_reinforcement_learning",
+        "sec_0181_training",
+        "sec_0397_concise_implementation",
+        "sec_0210_the_cross_correlation_operation",
+        "sec_0452_fine_tuning_the_model",
+        "sec_0702_statistical_significance",
+        "sec_0628_the_pokemon_dataset",
+        "sec_0665_a_little_matrix_calculus",
+        "sec_0685_maximum_likelihood_for_continuous_va"
+      ],
+      "target_rank": 2
+    },
+    {
+      "question_id": "stair_q_00028",
+      "query": "What key property holds for a policy?",
+      "target_id": "sec_0017_reinforcement_learning",
+      "target_title": "Reinforcement Learning",
+      "predictions": [
+        "sec_0005_data",
+        "sec_0017_reinforcement_learning",
+        "sec_0266_vocabulary",
+        "sec_0355_training",
+        "sec_0052_joint_probability",
+        "sec_0053_conditional_probability",
+        "sec_0054_bayes_theorem",
+        "sec_0444_key_value_stores",
+        "sec_0523_hierarchical_softmax",
+        "sec_0366_lagrangian"
+      ],
+      "target_rank": 2
+    },
+    {
+      "question_id": "stair_q_00030",
+      "query": "What does Reinforcement learners do?",
+      "target_id": "sec_0017_reinforcement_learning",
+      "target_title": "Reinforcement Learning",
+      "predictions": [
+        "sec_0017_reinforcement_learning",
+        "sec_0174_reinforcement_learning",
+        "sec_0172_bandits",
+        "sec_0173_control",
+        "sec_0175_considering_the_environment",
+        "sec_0020_success_stories",
+        "sec_0205_invariance",
+        "sec_0418_improving_computation",
+        "sec_0432_splitting_the_problem",
+        "sec_0444_key_value_stores"
+      ],
+      "target_rank": 1
+    },
+    {
+      "question_id": "stair_q_00032",
+      "query": "What is the core mechanism behind Gradually the accuracy of such systems?",
+      "target_id": "sec_0020_success_stories",
+      "target_title": "Success Stories",
+      "predictions": [
+        "sec_0020_success_stories",
+        "sec_0428_cache",
+        "sec_0225_training",
+        "sec_0103_classification_accuracy",
+        "sec_0176_fairness_accountability_and_transpar",
+        "sec_0672_from_discrete_to_continuous",
+        "sec_0444_key_value_stores",
+        "sec_0227_missing_ingredient_hardware",
+        "sec_0406_toy_problem",
+        "sec_0169_concept_shift_correction"
+      ],
+      "target_rank": 1
+    },
+    {
+      "question_id": "stair_q_00035",
+      "query": "What does much more pressing concern do?",
+      "target_id": "sec_0021_characteristics",
+      "target_title": "Characteristics",
+      "predictions": [
+        "sec_0021_characteristics",
+        "sec_0386_an_ill_conditioned_problem",
+        "sec_0176_fairness_accountability_and_transpar",
+        "sec_0432_splitting_the_problem",
+        "sec_0204_neural_networks_and_gpus",
+        "sec_0203_side_notes",
+        "sec_0169_concept_shift_correction",
+        "sec_0170_batch_learning",
+        "sec_0171_online_learning",
+        "sec_0444_key_value_stores"
+      ],
+      "target_rank": 1
+    },
+    {
+      "question_id": "stair_q_00036",
+      "query": "What role does Farmrobots play during computation or learning?",
+      "target_id": "sec_0021_characteristics",
+      "target_title": "Characteristics",
+      "predictions": [
+        "sec_0419_parallel_computation_on_gpus",
+        "sec_0418_improving_computation",
+        "sec_0444_key_value_stores",
+        "sec_0008_optimization_algorithms",
+        "sec_0048_detaching_computation",
+        "sec_0021_characteristics",
+        "sec_0432_splitting_the_problem",
+        "sec_0367_penalties",
+        "sec_0416_asynchrony_via_backend",
+        "sec_0196_layers_without_parameters"
+      ],
+      "target_rank": 6
+    },
+    {
+      "question_id": "stair_q_00039",
+      "query": "How can vector be characterized?",
+      "target_id": "sec_0022_getting_started",
+      "target_title": "Getting Started",
+      "predictions": [
+        "sec_0118_activation_function",
+        "sec_0117_initializing_model_parameters",
+        "sec_0038_matrix_vector_products",
+        "sec_0144_dropout_in_practice",
+        "sec_0005_data",
+        "sec_0632_geometry_of_vectors",
+        "sec_0088_vectorization_for_minibatches",
+        "sec_0089_log_likelihood",
+        "sec_0642_an_example",
+        "sec_0518_one_hot_vectors_are_a_bad_choice"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00041",
+      "query": "What does MXNet do?",
+      "target_id": "sec_0022_getting_started",
+      "target_title": "Getting Started",
+      "predictions": [
+        "sec_0386_an_ill_conditioned_problem",
+        "sec_0416_asynchrony_via_backend",
+        "sec_0195_instantiating_a_network",
+        "sec_0106_initializing_model_parameters",
+        "sec_0107_softmax_implementation_revisited",
+        "sec_0711_self_information",
+        "sec_0395_the_algorithm",
+        "sec_0205_invariance",
+        "sec_0418_improving_computation",
+        "sec_0196_layers_without_parameters"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00050",
+      "query": "What motivates the design or use of two successive rolls of a die?",
+      "target_id": "sec_0055_marginalization",
+      "target_title": "Marginalization",
+      "predictions": [
+        "sec_0055_marginalization",
+        "sec_0056_independence",
+        "sec_0057_application",
+        "sec_0050_axioms_of_probability_theory",
+        "sec_0051_random_variables",
+        "sec_0213_learning_a_kernel",
+        "sec_0009_regression",
+        "sec_0230_capacity_control_and_preprocessing",
+        "sec_0350_model",
+        "sec_0014_sequence_learning"
+      ],
+      "target_rank": 1
+    },
+    {
+      "question_id": "stair_q_00053",
+      "query": "Why is Obviously this important in this context?",
+      "target_id": "sec_0056_independence",
+      "target_title": "Independence",
+      "predictions": [
+        "sec_0055_marginalization",
+        "sec_0056_independence",
+        "sec_0406_toy_problem",
+        "sec_0285_full_computation",
+        "sec_0287_randomized_truncation",
+        "sec_0286_truncating_time_steps",
+        "sec_0665_a_little_matrix_calculus",
+        "sec_0650_an_observation",
+        "sec_0649_relating_back_to_eigenvectors",
+        "sec_0379_stochastic_gradients_and_finite_samp"
+      ],
+      "target_rank": 2
+    },
+    {
+      "question_id": "stair_q_00059",
+      "query": "What role does Themore formidable task play during computation or learning?",
+      "target_id": "sec_0065_making_predictions_with_the_learned",
+      "target_title": "Making Predictions with the Learned Model",
+      "predictions": [
+        "sec_0419_parallel_computation_on_gpus",
+        "sec_0065_making_predictions_with_the_learned",
+        "sec_0066_vectorization_for_speed",
+        "sec_0008_optimization_algorithms",
+        "sec_0204_neural_networks_and_gpus",
+        "sec_0418_improving_computation",
+        "sec_0545_from_task_specific_to_task_agnostic",
+        "sec_0444_key_value_stores",
+        "sec_0048_detaching_computation",
+        "sec_0546_bert_combining_the_best_of_both_worl"
+      ],
+      "target_rank": 2
+    },
+    {
+      "question_id": "stair_q_00063",
+      "query": "How is Estimating targets given features structured or applied?",
+      "target_id": "sec_0066_vectorization_for_speed",
+      "target_title": "Vectorization for Speed",
+      "predictions": [
+        "sec_0463_reading_the_dataset",
+        "sec_0020_success_stories",
+        "sec_0462_downloading_the_dataset",
+        "sec_0016_interacting_with_an_environment",
+        "sec_0076_training",
+        "sec_0009_regression",
+        "sec_0083_training",
+        "sec_0247_applying_batch_normalization_in_lene",
+        "sec_0176_fairness_accountability_and_transpar",
+        "sec_0061_linear_model"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00068",
+      "query": "What motivates the design or use of size of the?",
+      "target_id": "sec_0074_defining_the_loss_function",
+      "target_title": "Defining the Loss Function",
+      "predictions": [
+        "sec_0432_splitting_the_problem",
+        "sec_0148_concise_implementation",
+        "sec_0021_characteristics",
+        "sec_0544_from_context_independent_to_context",
+        "sec_0330_queries_keys_and_values",
+        "sec_0350_model",
+        "sec_0320_encoder",
+        "sec_0251_residual_blocks",
+        "sec_0345_implementation",
+        "sec_0415_serialization"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00069",
+      "query": "What motivates the design or use of following code?",
+      "target_id": "sec_0075_defining_the_optimization_algorithm",
+      "target_title": "Defining the Optimization Algorithm",
+      "predictions": [
+        "sec_0330_queries_keys_and_values",
+        "sec_0415_serialization",
+        "sec_0021_characteristics",
+        "sec_0432_splitting_the_problem",
+        "sec_0416_asynchrony_via_backend",
+        "sec_0246_implementation_from_scratch",
+        "sec_0544_from_context_independent_to_context",
+        "sec_0251_residual_blocks",
+        "sec_0350_model",
+        "sec_0148_concise_implementation"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00072",
+      "query": "What happens when we first try to pass data through our model?",
+      "target_id": "sec_0079_defining_the_model",
+      "target_title": "Defining the Model",
+      "predictions": [
+        "sec_0079_defining_the_model",
+        "sec_0439_network_initialization",
+        "sec_0080_initializing_model_parameters",
+        "sec_0081_defining_the_loss_function",
+        "sec_0082_defining_the_optimization_algorithm",
+        "sec_0076_training",
+        "sec_0202_copying",
+        "sec_0677_standard_deviations",
+        "sec_0148_concise_implementation",
+        "sec_0663_the_backpropagation_algorithm"
+      ],
+      "target_rank": 1
+    },
+    {
+      "question_id": "stair_q_00073",
+      "query": "What role does Wewill describe how this play during computation or learning?",
+      "target_id": "sec_0079_defining_the_model",
+      "target_title": "Defining the Model",
+      "predictions": [
+        "sec_0419_parallel_computation_on_gpus",
+        "sec_0019_the_road_to_deep_learning",
+        "sec_0444_key_value_stores",
+        "sec_0432_splitting_the_problem",
+        "sec_0720_pointwise_mutual_information",
+        "sec_0721_applications_of_mutual_information",
+        "sec_0418_improving_computation",
+        "sec_0076_training",
+        "sec_0411_warmup",
+        "sec_0008_optimization_algorithms"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00076",
+      "query": "What does real initialization do?",
+      "target_id": "sec_0080_initializing_model_parameters",
+      "target_title": "Initializing Model Parameters",
+      "predictions": [
+        "sec_0156_default_initialization",
+        "sec_0157_xavier_initialization",
+        "sec_0080_initializing_model_parameters",
+        "sec_0081_defining_the_loss_function",
+        "sec_0082_defining_the_optimization_algorithm",
+        "sec_0195_instantiating_a_network",
+        "sec_0439_network_initialization",
+        "sec_0031_scalars",
+        "sec_0158_beyond",
+        "sec_0392_scalar_functions"
+      ],
+      "target_rank": 3
+    },
+    {
+      "question_id": "stair_q_00078",
+      "query": "What is the core mechanism behind Herewe specify that each weight parameter?",
+      "target_id": "sec_0081_defining_the_loss_function",
+      "target_title": "Defining the Loss Function",
+      "predictions": [
+        "sec_0080_initializing_model_parameters",
+        "sec_0081_defining_the_loss_function",
+        "sec_0082_defining_the_optimization_algorithm",
+        "sec_0195_instantiating_a_network",
+        "sec_0441_data_parallel_training",
+        "sec_0444_key_value_stores",
+        "sec_0334_nonparametric_attention_pooling",
+        "sec_0439_network_initialization",
+        "sec_0189_targeted_parameters",
+        "sec_0376_stochastic_gradient_updates"
+      ],
+      "target_rank": 2
+    },
+    {
+      "question_id": "stair_q_00081",
+      "query": "Why is Herewe specify that each weight parameter important in this context?",
+      "target_id": "sec_0082_defining_the_optimization_algorithm",
+      "target_title": "Defining the Optimization Algorithm",
+      "predictions": [
+        "sec_0441_data_parallel_training",
+        "sec_0199_loading_and_saving_model_parameters",
+        "sec_0134_norms_and_weight_decay",
+        "sec_0195_instantiating_a_network",
+        "sec_0080_initializing_model_parameters",
+        "sec_0334_nonparametric_attention_pooling",
+        "sec_0081_defining_the_loss_function",
+        "sec_0082_defining_the_optimization_algorithm",
+        "sec_0698_statistical_bias",
+        "sec_0697_mean_squared_error"
+      ],
+      "target_rank": 8
+    },
+    {
+      "question_id": "stair_q_00091",
+      "query": "What happens when predictions are consistent with the label class y?",
+      "target_id": "sec_0103_classification_accuracy",
+      "target_title": "Classification Accuracy",
+      "predictions": [
+        "sec_0103_classification_accuracy",
+        "sec_0168_label_shift_correction",
+        "sec_0465_class_prediction_layer",
+        "sec_0076_training",
+        "sec_0065_making_predictions_with_the_learned",
+        "sec_0090_softmax_and_derivatives",
+        "sec_0091_cross_entropy_loss",
+        "sec_0005_data",
+        "sec_0148_concise_implementation",
+        "sec_0459_predicting_bounding_boxes_with_non_m"
+      ],
+      "target_rank": 1
+    },
+    {
+      "question_id": "stair_q_00099",
+      "query": "What trade-offs are associated with affine function of an affine function?",
+      "target_id": "sec_0112_from_linear_to_nonlinear",
+      "target_title": "From Linear to Nonlinear",
+      "predictions": [
+        "sec_0112_from_linear_to_nonlinear",
+        "sec_0084_classification_problem",
+        "sec_0085_network_architecture",
+        "sec_0244_convolutional_layers",
+        "sec_0243_fully_connected_layers",
+        "sec_0245_batch_normalization_during_predictio",
+        "sec_0650_an_observation",
+        "sec_0746_selecting_gpus",
+        "sec_0700_the_bias_variance_trade_off",
+        "sec_0061_linear_model"
+      ],
+      "target_rank": 1
+    },
+    {
+      "question_id": "stair_q_00102",
+      "query": "What happens when we train our models?",
+      "target_id": "sec_0123_statistical_learning_theory",
+      "target_title": "Statistical Learning Theory",
+      "predictions": [
+        "sec_0016_interacting_with_an_environment",
+        "sec_0148_concise_implementation",
+        "sec_0387_the_momentum_method",
+        "sec_0076_training",
+        "sec_0125_validation_dataset",
+        "sec_0126_k_fold_cross_validation",
+        "sec_0386_an_ill_conditioned_problem",
+        "sec_0063_analytic_solution",
+        "sec_0064_minibatch_stochastic_gradient_descen",
+        "sec_0006_models"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00106",
+      "query": "What motivates the design or use of model whose parameters?",
+      "target_id": "sec_0124_model_complexity",
+      "target_title": "Model Complexity",
+      "predictions": [
+        "sec_0004_a_motivating_example",
+        "sec_0124_model_complexity",
+        "sec_0246_implementation_from_scratch",
+        "sec_0154_exploding_gradients",
+        "sec_0155_breaking_the_symmetry",
+        "sec_0330_queries_keys_and_values",
+        "sec_0544_from_context_independent_to_context",
+        "sec_0350_model",
+        "sec_0152_training_neural_networks",
+        "sec_0021_characteristics"
+      ],
+      "target_rank": 2
+    },
+    {
+      "question_id": "stair_q_00107",
+      "query": "How does Sometimes the models subject to comparison function conceptually?",
+      "target_id": "sec_0124_model_complexity",
+      "target_title": "Model Complexity",
+      "predictions": [
+        "sec_0421_computers",
+        "sec_0019_the_road_to_deep_learning",
+        "sec_0008_optimization_algorithms",
+        "sec_0227_missing_ingredient_hardware",
+        "sec_0741_installing_mxnet_and_downloading_the",
+        "sec_0016_interacting_with_an_environment",
+        "sec_0205_invariance",
+        "sec_0159_covariate_shift",
+        "sec_0017_reinforcement_learning",
+        "sec_0397_concise_implementation"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00112",
+      "query": "How is One popular solution to this problem structured or applied?",
+      "target_id": "sec_0126_k_fold_cross_validation",
+      "target_title": "K-Fold Cross-Validation",
+      "predictions": [
+        "sec_0125_validation_dataset",
+        "sec_0126_k_fold_cross_validation",
+        "sec_0011_tagging",
+        "sec_0377_dynamic_learning_rate",
+        "sec_0269_markov_models_and_n_grams",
+        "sec_0014_sequence_learning",
+        "sec_0359_vanishing_gradients",
+        "sec_0172_bandits",
+        "sec_0173_control",
+        "sec_0174_reinforcement_learning"
+      ],
+      "target_rank": 2
+    },
+    {
+      "question_id": "stair_q_00113",
+      "query": "How does Then model training and validation function conceptually?",
+      "target_id": "sec_0126_k_fold_cross_validation",
+      "target_title": "K-Fold Cross-Validation",
+      "predictions": [
+        "sec_0125_validation_dataset",
+        "sec_0126_k_fold_cross_validation",
+        "sec_0503_organizing_the_dataset",
+        "sec_0184_submitting_predictions_on_kaggle",
+        "sec_0183_model_selection",
+        "sec_0181_training",
+        "sec_0065_making_predictions_with_the_learned",
+        "sec_0159_covariate_shift",
+        "sec_0168_label_shift_correction",
+        "sec_0471_reading_the_dataset_and_initializing"
+      ],
+      "target_rank": 2
+    },
+    {
+      "question_id": "stair_q_00118",
+      "query": "What motivates the design or use of authors argue that neural network overfitting?",
+      "target_id": "sec_0144_dropout_in_practice",
+      "target_title": "Dropout in Practice",
+      "predictions": [
+        "sec_0144_dropout_in_practice",
+        "sec_0228_architecture",
+        "sec_0229_activation_functions",
+        "sec_0254_from_resnet_to_densenet",
+        "sec_0230_capacity_control_and_preprocessing",
+        "sec_0432_splitting_the_problem",
+        "sec_0238_training",
+        "sec_0249_controversy",
+        "sec_0142_overfitting_revisited",
+        "sec_0251_residual_blocks"
+      ],
+      "target_rank": 1
+    },
+    {
+      "question_id": "stair_q_00120",
+      "query": "What happens when we apply dropout to a hidden layer?",
+      "target_id": "sec_0144_dropout_in_practice",
+      "target_title": "Dropout in Practice",
+      "predictions": [
+        "sec_0148_concise_implementation",
+        "sec_0144_dropout_in_practice",
+        "sec_0154_exploding_gradients",
+        "sec_0155_breaking_the_symmetry",
+        "sec_0113_universal_approximators",
+        "sec_0320_encoder",
+        "sec_0599_implementing_the_model",
+        "sec_0600_reimplementing_the_evaluator",
+        "sec_0142_overfitting_revisited",
+        "sec_0143_robustness_through_perturbations"
+      ],
+      "target_rank": 2
+    },
+    {
+      "question_id": "stair_q_00126",
+      "query": "How does Assume that you want to compare against alternative approaches?",
+      "target_id": "sec_0152_training_neural_networks",
+      "target_title": "Training Neural Networks",
+      "predictions": [
+        "sec_0105_prediction",
+        "sec_0380_vectorization_and_caches",
+        "sec_0017_reinforcement_learning",
+        "sec_0744_using_google_colab",
+        "sec_0743_closing_unused_instances",
+        "sec_0116_tanh_function",
+        "sec_0359_vanishing_gradients",
+        "sec_0249_controversy",
+        "sec_0178_kaggle",
+        "sec_0367_penalties"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00129",
+      "query": "What trade-offs are associated with this a bit better?",
+      "target_id": "sec_0154_exploding_gradients",
+      "target_title": "Exploding Gradients",
+      "predictions": [
+        "sec_0090_softmax_and_derivatives",
+        "sec_0091_cross_entropy_loss",
+        "sec_0650_an_observation",
+        "sec_0746_selecting_gpus",
+        "sec_0649_relating_back_to_eigenvectors",
+        "sec_0700_the_bias_variance_trade_off",
+        "sec_0754_pull_request",
+        "sec_0755_submitting_pull_request",
+        "sec_0360_convex_sets",
+        "sec_0443_multi_machine_training"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00132",
+      "query": "What key property holds for during forward propagation either hidden unit?",
+      "target_id": "sec_0154_exploding_gradients",
+      "target_title": "Exploding Gradients",
+      "predictions": [
+        "sec_0154_exploding_gradients",
+        "sec_0155_breaking_the_symmetry",
+        "sec_0144_dropout_in_practice",
+        "sec_0152_training_neural_networks",
+        "sec_0309_definition",
+        "sec_0310_computational_cost_and_applications",
+        "sec_0215_feature_map_and_receptive_field",
+        "sec_0185_a_custom_block",
+        "sec_0599_implementing_the_model",
+        "sec_0600_reimplementing_the_evaluator"
+      ],
+      "target_rank": 1
+    },
+    {
+      "question_id": "stair_q_00134",
+      "query": "How does this a bit better work?",
+      "target_id": "sec_0155_breaking_the_symmetry",
+      "target_title": "Breaking the Symmetry",
+      "predictions": [
+        "sec_0407_schedulers",
+        "sec_0181_training",
+        "sec_0090_softmax_and_derivatives",
+        "sec_0091_cross_entropy_loss",
+        "sec_0746_selecting_gpus",
+        "sec_0432_splitting_the_problem",
+        "sec_0665_a_little_matrix_calculus",
+        "sec_0443_multi_machine_training",
+        "sec_0711_self_information",
+        "sec_0677_standard_deviations"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00136",
+      "query": "What is the core mechanism behind during forward propagation either hidden unit?",
+      "target_id": "sec_0155_breaking_the_symmetry",
+      "target_title": "Breaking the Symmetry",
+      "predictions": [
+        "sec_0154_exploding_gradients",
+        "sec_0155_breaking_the_symmetry",
+        "sec_0152_training_neural_networks",
+        "sec_0144_dropout_in_practice",
+        "sec_0309_definition",
+        "sec_0310_computational_cost_and_applications",
+        "sec_0185_a_custom_block",
+        "sec_0149_forward_propagation",
+        "sec_0599_implementing_the_model",
+        "sec_0600_reimplementing_the_evaluator"
+      ],
+      "target_rank": 2
+    },
+    {
+      "question_id": "stair_q_00149",
+      "query": "What does Themodel that we obtain inthisway do?",
+      "target_id": "sec_0184_submitting_predictions_on_kaggle",
+      "target_title": "Submitting Predictions on Kaggle",
+      "predictions": [
+        "sec_0205_invariance",
+        "sec_0668_change_of_variables",
+        "sec_0328_beam_search",
+        "sec_0076_training",
+        "sec_0432_splitting_the_problem",
+        "sec_0685_maximum_likelihood_for_continuous_va",
+        "sec_0632_geometry_of_vectors",
+        "sec_0702_statistical_significance",
+        "sec_0657_higher_order_derivatives",
+        "sec_0017_reinforcement_learning"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00152",
+      "query": "What motivates the design or use of Generate an?",
+      "target_id": "sec_0185_a_custom_block",
+      "target_title": "A Custom Block",
+      "predictions": [
+        "sec_0021_characteristics",
+        "sec_0416_asynchrony_via_backend",
+        "sec_0111_incorporating_hidden_layers",
+        "sec_0110_linear_models_may_go_wrong",
+        "sec_0330_queries_keys_and_values",
+        "sec_0624_generate_some_real_data",
+        "sec_0350_model",
+        "sec_0544_from_context_independent_to_context",
+        "sec_0432_splitting_the_problem",
+        "sec_0148_concise_implementation"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00158",
+      "query": "What key property holds for For this reason the deep learning framework?",
+      "target_id": "sec_0199_loading_and_saving_model_parameters",
+      "target_title": "Loading and Saving Model Parameters",
+      "predictions": [
+        "sec_0005_data",
+        "sec_0199_loading_and_saving_model_parameters",
+        "sec_0444_key_value_stores",
+        "sec_0366_lagrangian",
+        "sec_0749_adding_a_new_section_or_a_new_framew",
+        "sec_0021_characteristics",
+        "sec_0052_joint_probability",
+        "sec_0053_conditional_probability",
+        "sec_0054_bayes_theorem",
+        "sec_0429_gpus_and_other_accelerators"
+      ],
+      "target_rank": 2
+    },
+    {
+      "question_id": "stair_q_00162",
+      "query": "What trade-offs are associated with Almost all other sections do not?",
+      "target_id": "sec_0200_computing_devices",
+      "target_title": "Computing Devices",
+      "predictions": [
+        "sec_0200_computing_devices",
+        "sec_0700_the_bias_variance_trade_off",
+        "sec_0022_getting_started",
+        "sec_0650_an_observation",
+        "sec_0134_norms_and_weight_decay",
+        "sec_0649_relating_back_to_eigenvectors",
+        "sec_0111_incorporating_hidden_layers",
+        "sec_0110_linear_models_may_go_wrong",
+        "sec_0004_a_motivating_example",
+        "sec_0021_characteristics"
+      ],
+      "target_rank": 1
+    },
+    {
+      "question_id": "stair_q_00168",
+      "query": "How does height and width of the kernel function conceptually?",
+      "target_id": "sec_0210_the_cross_correlation_operation",
+      "target_title": "The Cross-Correlation Operation",
+      "predictions": [
+        "sec_0210_the_cross_correlation_operation",
+        "sec_0230_capacity_control_and_preprocessing",
+        "sec_0487_the_model",
+        "sec_0217_stride",
+        "sec_0236_nin_blocks",
+        "sec_0466_bounding_box_prediction_layer",
+        "sec_0467_concatenating_predictions_for_multip",
+        "sec_0216_padding",
+        "sec_0224_lenet",
+        "sec_0485_padding_strides_and_multiple_channel"
+      ],
+      "target_rank": 1
+    },
+    {
+      "question_id": "stair_q_00173",
+      "query": "What key property holds for Assuming that kh?",
+      "target_id": "sec_0216_padding",
+      "target_title": "Padding",
+      "predictions": [
+        "sec_0216_padding",
+        "sec_0005_data",
+        "sec_0218_multiple_input_channels",
+        "sec_0484_basic_operation",
+        "sec_0374_preconditioning",
+        "sec_0375_gradient_descent_with_line_search",
+        "sec_0355_training",
+        "sec_0052_joint_probability",
+        "sec_0053_conditional_probability",
+        "sec_0054_bayes_theorem"
+      ],
+      "target_rank": 1
+    },
+    {
+      "question_id": "stair_q_00175",
+      "query": "Why is Choosing odd kernel sizes important in this context?",
+      "target_id": "sec_0216_padding",
+      "target_title": "Padding",
+      "predictions": [
+        "sec_0216_padding",
+        "sec_0379_stochastic_gradients_and_finite_samp",
+        "sec_0210_the_cross_correlation_operation",
+        "sec_0566_loading_pretrained_word_vectors",
+        "sec_0406_toy_problem",
+        "sec_0565_defining_the_model",
+        "sec_0214_cross_correlation_and_convolution",
+        "sec_0320_encoder",
+        "sec_0432_splitting_the_problem",
+        "sec_0665_a_little_matrix_calculus"
+      ],
+      "target_rank": 1
+    },
+    {
+      "question_id": "stair_q_00179",
+      "query": "What does Let us check whether this do?",
+      "target_id": "sec_0220_11_convolutional_layer",
+      "target_title": "11 Convolutional Layer",
+      "predictions": [
+        "sec_0220_11_convolutional_layer",
+        "sec_0194_tied_parameters",
+        "sec_0015_unsupervised_and_self_supervised_lea",
+        "sec_0418_improving_computation",
+        "sec_0156_default_initialization",
+        "sec_0157_xavier_initialization",
+        "sec_0753_editing_the_book_and_push",
+        "sec_0428_cache",
+        "sec_0665_a_little_matrix_calculus",
+        "sec_0382_reading_the_dataset"
+      ],
+      "target_rank": 1
+    },
+    {
+      "question_id": "stair_q_00191",
+      "query": "What is the core mechanism behind middle two paths?",
+      "target_id": "sec_0239_inception_blocks",
+      "target_title": "Inception Blocks",
+      "predictions": [
+        "sec_0239_inception_blocks",
+        "sec_0240_googlenet_model",
+        "sec_0024_broadcasting_mechanism",
+        "sec_0428_cache",
+        "sec_0444_key_value_stores",
+        "sec_0241_training",
+        "sec_0429_gpus_and_other_accelerators",
+        "sec_0227_missing_ingredient_hardware",
+        "sec_0005_data",
+        "sec_0018_roots"
+      ],
+      "target_rank": 1
+    },
+    {
+      "question_id": "stair_q_00192",
+      "query": "Why is fourth path important in this context?",
+      "target_id": "sec_0239_inception_blocks",
+      "target_title": "Inception Blocks",
+      "predictions": [
+        "sec_0441_data_parallel_training",
+        "sec_0615_dataset_wrapper",
+        "sec_0614_an_online_advertising_dataset",
+        "sec_0406_toy_problem",
+        "sec_0665_a_little_matrix_calculus",
+        "sec_0544_from_context_independent_to_context",
+        "sec_0650_an_observation",
+        "sec_0649_relating_back_to_eigenvectors",
+        "sec_0431_more_latency_numbers",
+        "sec_0012_search"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00197",
+      "query": "What trade-offs are associated with design?",
+      "target_id": "sec_0251_residual_blocks",
+      "target_title": "Residual Blocks",
+      "predictions": [
+        "sec_0700_the_bias_variance_trade_off",
+        "sec_0650_an_observation",
+        "sec_0649_relating_back_to_eigenvectors",
+        "sec_0021_characteristics",
+        "sec_0330_queries_keys_and_values",
+        "sec_0616_2_way_factorization_machines",
+        "sec_0096_reading_the_dataset",
+        "sec_0134_norms_and_weight_decay",
+        "sec_0416_asynchrony_via_backend",
+        "sec_0226_missing_ingredient_data"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00200",
+      "query": "Why might In terms of implementation this be chosen instead of adding terms?",
+      "target_id": "sec_0255_dense_blocks",
+      "target_title": "Dense Blocks",
+      "predictions": [
+        "sec_0255_dense_blocks",
+        "sec_0403_the_algorithm",
+        "sec_0432_splitting_the_problem",
+        "sec_0249_controversy",
+        "sec_0254_from_resnet_to_densenet",
+        "sec_0009_regression",
+        "sec_0250_function_classes",
+        "sec_0011_tagging",
+        "sec_0108_optimization_algorithm",
+        "sec_0031_scalars"
+      ],
+      "target_rank": 1
+    },
+    {
+      "question_id": "stair_q_00205",
+      "query": "What is the core mechanism behind Whenever this approximation?",
+      "target_id": "sec_0260_markov_models",
+      "target_title": "Markov Models",
+      "predictions": [
+        "sec_0260_markov_models",
+        "sec_0285_full_computation",
+        "sec_0287_randomized_truncation",
+        "sec_0286_truncating_time_steps",
+        "sec_0409_multi_factor_scheduler",
+        "sec_0444_key_value_stores",
+        "sec_0666_geometric_interpretation",
+        "sec_0024_broadcasting_mechanism",
+        "sec_0428_cache",
+        "sec_0656_linear_approximation"
+      ],
+      "target_rank": 1
+    },
+    {
+      "question_id": "stair_q_00208",
+      "query": "What does things simple do?",
+      "target_id": "sec_0262_training",
+      "target_title": "Training",
+      "predictions": [
+        "sec_0181_training",
+        "sec_0444_key_value_stores",
+        "sec_0262_training",
+        "sec_0432_splitting_the_problem",
+        "sec_0407_schedulers",
+        "sec_0069_biology",
+        "sec_0070_generating_the_dataset",
+        "sec_0392_scalar_functions",
+        "sec_0031_scalars",
+        "sec_0306_concise_implementation"
+      ],
+      "target_rank": 3
+    },
+    {
+      "question_id": "stair_q_00213",
+      "query": "What trade-offs are associated with solution?",
+      "target_id": "sec_0269_markov_models_and_n_grams",
+      "target_title": "Markov Models and n-grams",
+      "predictions": [
+        "sec_0700_the_bias_variance_trade_off",
+        "sec_0650_an_observation",
+        "sec_0649_relating_back_to_eigenvectors",
+        "sec_0386_an_ill_conditioned_problem",
+        "sec_0358_saddle_points",
+        "sec_0125_validation_dataset",
+        "sec_0126_k_fold_cross_validation",
+        "sec_0377_dynamic_learning_rate",
+        "sec_0063_analytic_solution",
+        "sec_0616_2_way_factorization_machines"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00219",
+      "query": "How does output of such a fully-connected layer compare against alternative approaches?",
+      "target_id": "sec_0274_recurrent_neural_networks_with_hidde",
+      "target_title": "Recurrent Neural Networks with Hidden States",
+      "predictions": [
+        "sec_0583_question_answering",
+        "sec_0582_text_tagging",
+        "sec_0086_parameterization_cost_of_fully_conne",
+        "sec_0258_training",
+        "sec_0224_lenet",
+        "sec_0230_capacity_control_and_preprocessing",
+        "sec_0148_concise_implementation",
+        "sec_0087_softmax_operation",
+        "sec_0487_the_model",
+        "sec_0228_architecture"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00226",
+      "query": "What key property holds for outputs of two gates?",
+      "target_id": "sec_0290_reset_gate_and_update_gate",
+      "target_title": "Reset Gate and Update Gate",
+      "predictions": [
+        "sec_0005_data",
+        "sec_0355_training",
+        "sec_0290_reset_gate_and_update_gate",
+        "sec_0266_vocabulary",
+        "sec_0444_key_value_stores",
+        "sec_0354_decoder",
+        "sec_0351_positionwise_feed_forward_networks",
+        "sec_0540_byte_pair_encoding",
+        "sec_0052_joint_probability",
+        "sec_0053_conditional_probability"
+      ],
+      "target_rank": 3
+    },
+    {
+      "question_id": "stair_q_00228",
+      "query": "How does Inthiscase the information from Xt function conceptually?",
+      "target_id": "sec_0292_hidden_state",
+      "target_title": "Hidden State",
+      "predictions": [
+        "sec_0276_perplexity",
+        "sec_0308_dynamic_programming_in_hidden_markov",
+        "sec_0092_entropy",
+        "sec_0093_surprisal",
+        "sec_0094_cross_entropy_revisited",
+        "sec_0392_scalar_functions",
+        "sec_0395_the_algorithm",
+        "sec_0320_encoder",
+        "sec_0378_convergence_analysis_for_convex_obje",
+        "sec_0714_interpretations"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00233",
+      "query": "Why is During test time we only important in this context?",
+      "target_id": "sec_0310_computational_cost_and_applications",
+      "target_title": "Computational Cost and Applications",
+      "predictions": [
+        "sec_0249_controversy",
+        "sec_0309_definition",
+        "sec_0310_computational_cost_and_applications",
+        "sec_0544_from_context_independent_to_context",
+        "sec_0263_prediction",
+        "sec_0055_marginalization",
+        "sec_0056_independence",
+        "sec_0406_toy_problem",
+        "sec_0060_finding_the_usage_of_specific_functi",
+        "sec_0411_warmup"
+      ],
+      "target_rank": 3
+    },
+    {
+      "question_id": "stair_q_00237",
+      "query": "How does first component compare against alternative approaches?",
+      "target_id": "sec_0317_encoder",
+      "target_title": "Encoder",
+      "predictions": [
+        "sec_0714_interpretations",
+        "sec_0715_properties_of_entropy",
+        "sec_0317_encoder",
+        "sec_0380_vectorization_and_caches",
+        "sec_0602_bayesian_personalized_ranking_loss_a",
+        "sec_0621_model_architectures",
+        "sec_0526_extracting_center_words_and_context",
+        "sec_0604_the_neumf_model",
+        "sec_0367_penalties",
+        "sec_0582_text_tagging"
+      ],
+      "target_rank": 3
+    },
+    {
+      "question_id": "stair_q_00248",
+      "query": "What specific behavior is exhibited by visualize the pattern of attention later?",
+      "target_id": "sec_0332_generating_the_dataset",
+      "target_title": "Generating the Dataset",
+      "predictions": [
+        "sec_0018_roots",
+        "sec_0609_model_architectures",
+        "sec_0342_defining_the_decoder_with_attention",
+        "sec_0331_visualization_of_attention",
+        "sec_0635_geometry_of_linear_transformations",
+        "sec_0647_eigenvectors_as_long_term_behavior",
+        "sec_0355_training",
+        "sec_0246_implementation_from_scratch",
+        "sec_0341_model",
+        "sec_0060_finding_the_usage_of_specific_functi"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00252",
+      "query": "What is meant by encoder-decoder attention?",
+      "target_id": "sec_0351_positionwise_feed_forward_networks",
+      "target_title": "Positionwise Feed-Forward Networks",
+      "predictions": [
+        "sec_0354_decoder",
+        "sec_0355_training",
+        "sec_0343_training",
+        "sec_0342_defining_the_decoder_with_attention",
+        "sec_0341_model",
+        "sec_0351_positionwise_feed_forward_networks",
+        "sec_0350_model",
+        "sec_0317_encoder",
+        "sec_0324_prediction",
+        "sec_0599_implementing_the_model"
+      ],
+      "target_rank": 6
+    },
+    {
+      "question_id": "stair_q_00261",
+      "query": "Why is Assume that X and Y important in this context?",
+      "target_id": "sec_0360_convex_sets",
+      "target_title": "Convex Sets",
+      "predictions": [
+        "sec_0665_a_little_matrix_calculus",
+        "sec_0657_higher_order_derivatives",
+        "sec_0360_convex_sets",
+        "sec_0199_loading_and_saving_model_parameters",
+        "sec_0418_improving_computation",
+        "sec_0379_stochastic_gradients_and_finite_samp",
+        "sec_0544_from_context_independent_to_context",
+        "sec_0169_concept_shift_correction",
+        "sec_0170_batch_learning",
+        "sec_0171_online_learning"
+      ],
+      "target_rank": 3
+    },
+    {
+      "question_id": "stair_q_00267",
+      "query": "Why is adding penalties important in this context?",
+      "target_id": "sec_0368_projections",
+      "target_title": "Projections",
+      "predictions": [
+        "sec_0367_penalties",
+        "sec_0368_projections",
+        "sec_0441_data_parallel_training",
+        "sec_0250_function_classes",
+        "sec_0545_from_task_specific_to_task_agnostic",
+        "sec_0546_bert_combining_the_best_of_both_worl",
+        "sec_0432_splitting_the_problem",
+        "sec_0429_gpus_and_other_accelerators",
+        "sec_0665_a_little_matrix_calculus",
+        "sec_0544_from_context_independent_to_context"
+      ],
+      "target_rank": 2
+    },
+    {
+      "question_id": "stair_q_00272",
+      "query": "What specific behavior is exhibited by a single step?",
+      "target_id": "sec_0372_newton_s_method",
+      "target_title": "Newton\u2019s Method",
+      "predictions": [
+        "sec_0647_eigenvectors_as_long_term_behavior",
+        "sec_0059_finding_all_the_functions_and_classe",
+        "sec_0060_finding_the_usage_of_specific_functi",
+        "sec_0648_behavior_on_random_data",
+        "sec_0018_roots",
+        "sec_0663_the_backpropagation_algorithm",
+        "sec_0422_memory",
+        "sec_0560_representing_single_text_with_rnns",
+        "sec_0635_geometry_of_linear_transformations",
+        "sec_0545_from_task_specific_to_task_agnostic"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00277",
+      "query": "What key property holds for Implement thealgorithm and?",
+      "target_id": "sec_0374_preconditioning",
+      "target_title": "Preconditioning",
+      "predictions": [
+        "sec_0005_data",
+        "sec_0266_vocabulary",
+        "sec_0403_the_algorithm",
+        "sec_0355_training",
+        "sec_0395_the_algorithm",
+        "sec_0052_joint_probability",
+        "sec_0053_conditional_probability",
+        "sec_0054_bayes_theorem",
+        "sec_0444_key_value_stores",
+        "sec_0757_parameters"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00279",
+      "query": "How does Assuming that for both the natural scale work?",
+      "target_id": "sec_0375_gradient_descent_with_line_search",
+      "target_title": "Gradient Descent with Line Search",
+      "predictions": [
+        "sec_0374_preconditioning",
+        "sec_0375_gradient_descent_with_line_search",
+        "sec_0692_exponential_family",
+        "sec_0432_splitting_the_problem",
+        "sec_0418_improving_computation",
+        "sec_0076_training",
+        "sec_0522_negative_sampling",
+        "sec_0156_default_initialization",
+        "sec_0157_xavier_initialization",
+        "sec_0546_bert_combining_the_best_of_both_worl"
+      ],
+      "target_rank": 2
+    },
+    {
+      "question_id": "stair_q_00285",
+      "query": "What trade-offs are associated with detailed discussion of this?",
+      "target_id": "sec_0380_vectorization_and_caches",
+      "target_title": "Vectorization and Caches",
+      "predictions": [
+        "sec_0379_stochastic_gradients_and_finite_samp",
+        "sec_0385_leaky_averages",
+        "sec_0650_an_observation",
+        "sec_0649_relating_back_to_eigenvectors",
+        "sec_0309_definition",
+        "sec_0310_computational_cost_and_applications",
+        "sec_0700_the_bias_variance_trade_off",
+        "sec_0406_toy_problem",
+        "sec_0433_data_parallelism",
+        "sec_0134_norms_and_weight_decay"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00293",
+      "query": "What key property holds for For reasonable distributions of gt this?",
+      "target_id": "sec_0398_the_algorithm",
+      "target_title": "The Algorithm",
+      "predictions": [
+        "sec_0398_the_algorithm",
+        "sec_0385_leaky_averages",
+        "sec_0005_data",
+        "sec_0403_the_algorithm",
+        "sec_0018_roots",
+        "sec_0366_lagrangian",
+        "sec_0395_the_algorithm",
+        "sec_0052_joint_probability",
+        "sec_0053_conditional_probability",
+        "sec_0054_bayes_theorem"
+      ],
+      "target_rank": 1
+    },
+    {
+      "question_id": "stair_q_00303",
+      "query": "What trade-offs are associated with At the same time the code?",
+      "target_id": "sec_0415_serialization",
+      "target_title": "Serialization",
+      "predictions": [
+        "sec_0415_serialization",
+        "sec_0650_an_observation",
+        "sec_0649_relating_back_to_eigenvectors",
+        "sec_0443_multi_machine_training",
+        "sec_0700_the_bias_variance_trade_off",
+        "sec_0414_acceleration_by_hybridization",
+        "sec_0701_evaluating_estimators_in_code",
+        "sec_0204_neural_networks_and_gpus",
+        "sec_0200_computing_devices",
+        "sec_0134_norms_and_weight_decay"
+      ],
+      "target_rank": 1
+    },
+    {
+      "question_id": "stair_q_00304",
+      "query": "How does Let us define a class to work?",
+      "target_id": "sec_0415_serialization",
+      "target_title": "Serialization",
+      "predictions": [
+        "sec_0432_splitting_the_problem",
+        "sec_0079_defining_the_model",
+        "sec_0685_maximum_likelihood_for_continuous_va",
+        "sec_0465_class_prediction_layer",
+        "sec_0665_a_little_matrix_calculus",
+        "sec_0677_standard_deviations",
+        "sec_0647_eigenvectors_as_long_term_behavior",
+        "sec_0272_sequential_partitioning",
+        "sec_0055_marginalization",
+        "sec_0056_independence"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00314",
+      "query": "What does Typically pairs of memory modules do?",
+      "target_id": "sec_0422_memory",
+      "target_title": "Memory",
+      "predictions": [
+        "sec_0422_memory",
+        "sec_0428_cache",
+        "sec_0432_splitting_the_problem",
+        "sec_0027_conversion_to_other_python_objects",
+        "sec_0200_computing_devices",
+        "sec_0204_neural_networks_and_gpus",
+        "sec_0011_tagging",
+        "sec_0549_next_sentence_prediction",
+        "sec_0031_scalars",
+        "sec_0252_resnet_model"
+      ],
+      "target_rank": 1
+    },
+    {
+      "question_id": "stair_q_00315",
+      "query": "What role does GPU memory play during computation or learning?",
+      "target_id": "sec_0422_memory",
+      "target_title": "Memory",
+      "predictions": [
+        "sec_0419_parallel_computation_on_gpus",
+        "sec_0432_splitting_the_problem",
+        "sec_0204_neural_networks_and_gpus",
+        "sec_0203_side_notes",
+        "sec_0200_computing_devices",
+        "sec_0201_storage_on_the_gpu",
+        "sec_0444_key_value_stores",
+        "sec_0421_computers",
+        "sec_0019_the_road_to_deep_learning",
+        "sec_0452_fine_tuning_the_model"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00321",
+      "query": "How does Instructions function conceptually?",
+      "target_id": "sec_0427_vectorization",
+      "target_title": "Vectorization",
+      "predictions": [
+        "sec_0426_microarchitecture",
+        "sec_0427_vectorization",
+        "sec_0753_editing_the_book_and_push",
+        "sec_0059_finding_all_the_functions_and_classe",
+        "sec_0428_cache",
+        "sec_0060_finding_the_usage_of_specific_functi",
+        "sec_0452_fine_tuning_the_model",
+        "sec_0397_concise_implementation",
+        "sec_0728_editing_and_running_the_code_locally",
+        "sec_0081_defining_the_loss_function"
+      ],
+      "target_rank": 2
+    },
+    {
+      "question_id": "stair_q_00327",
+      "query": "What specific behavior is exhibited by No storage of intermediate data?",
+      "target_id": "sec_0429_gpus_and_other_accelerators",
+      "target_title": "GPUs and other Accelerators",
+      "predictions": [
+        "sec_0647_eigenvectors_as_long_term_behavior",
+        "sec_0423_hard_disk_drives",
+        "sec_0424_solid_state_drives",
+        "sec_0648_behavior_on_random_data",
+        "sec_0004_a_motivating_example",
+        "sec_0060_finding_the_usage_of_specific_functi",
+        "sec_0249_controversy",
+        "sec_0018_roots",
+        "sec_0152_training_neural_networks",
+        "sec_0009_regression"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00330",
+      "query": "Why is interface between layers also important in this context?",
+      "target_id": "sec_0432_splitting_the_problem",
+      "target_title": "Splitting the Problem",
+      "predictions": [
+        "sec_0432_splitting_the_problem",
+        "sec_0317_encoder",
+        "sec_0249_controversy",
+        "sec_0341_model",
+        "sec_0342_defining_the_decoder_with_attention",
+        "sec_0320_encoder",
+        "sec_0227_missing_ingredient_hardware",
+        "sec_0406_toy_problem",
+        "sec_0745_selecting_servers",
+        "sec_0012_search"
+      ],
+      "target_rank": 1
+    },
+    {
+      "question_id": "stair_q_00333",
+      "query": "What key property holds for problem?",
+      "target_id": "sec_0432_splitting_the_problem",
+      "target_title": "Splitting the Problem",
+      "predictions": [
+        "sec_0005_data",
+        "sec_0355_training",
+        "sec_0366_lagrangian",
+        "sec_0266_vocabulary",
+        "sec_0444_key_value_stores",
+        "sec_0523_hierarchical_softmax",
+        "sec_0052_joint_probability",
+        "sec_0053_conditional_probability",
+        "sec_0054_bayes_theorem",
+        "sec_0385_leaky_averages"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00338",
+      "query": "What trade-offs are associated with time for computation?",
+      "target_id": "sec_0440_training",
+      "target_title": "Training",
+      "predictions": [
+        "sec_0616_2_way_factorization_machines",
+        "sec_0200_computing_devices",
+        "sec_0418_improving_computation",
+        "sec_0650_an_observation",
+        "sec_0649_relating_back_to_eigenvectors",
+        "sec_0700_the_bias_variance_trade_off",
+        "sec_0204_neural_networks_and_gpus",
+        "sec_0219_multiple_output_channels",
+        "sec_0416_asynchrony_via_backend",
+        "sec_0096_reading_the_dataset"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00344",
+      "query": "Why is Themembervariable important in this context?",
+      "target_id": "sec_0451_defining_and_initializing_the_model",
+      "target_title": "Defining and Initializing the Model",
+      "predictions": [
+        "sec_0451_defining_and_initializing_the_model",
+        "sec_0665_a_little_matrix_calculus",
+        "sec_0544_from_context_independent_to_context",
+        "sec_0650_an_observation",
+        "sec_0649_relating_back_to_eigenvectors",
+        "sec_0012_search",
+        "sec_0249_controversy",
+        "sec_0060_finding_the_usage_of_specific_functi",
+        "sec_0317_encoder",
+        "sec_0013_recommender_systems"
+      ],
+      "target_rank": 1
+    },
+    {
+      "question_id": "stair_q_00354",
+      "query": "What motivates the design or use of Givena feature?",
+      "target_id": "sec_0461_multiscale_detection",
+      "target_title": "Multiscale Detection",
+      "predictions": [
+        "sec_0469_base_network_block",
+        "sec_0021_characteristics",
+        "sec_0442_ring_synchronization",
+        "sec_0330_queries_keys_and_values",
+        "sec_0544_from_context_independent_to_context",
+        "sec_0246_implementation_from_scratch",
+        "sec_0487_the_model",
+        "sec_0432_splitting_the_problem",
+        "sec_0470_the_complete_model",
+        "sec_0350_model"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00358",
+      "query": "How does To concatenate these two prediction function conceptually?",
+      "target_id": "sec_0466_bounding_box_prediction_layer",
+      "target_title": "Bounding Box Prediction Layer",
+      "predictions": [
+        "sec_0466_bounding_box_prediction_layer",
+        "sec_0467_concatenating_predictions_for_multip",
+        "sec_0274_recurrent_neural_networks_with_hidde",
+        "sec_0598_model",
+        "sec_0459_predicting_bounding_boxes_with_non_m",
+        "sec_0280_prediction",
+        "sec_0041_more_on_linear_algebra",
+        "sec_0549_next_sentence_prediction",
+        "sec_0604_the_neumf_model",
+        "sec_0023_operations"
+      ],
+      "target_rank": 1
+    },
+    {
+      "question_id": "stair_q_00363",
+      "query": "How does Can you further work?",
+      "target_id": "sec_0475_r_cnns",
+      "target_title": "R-CNNs",
+      "predictions": [
+        "sec_0444_key_value_stores",
+        "sec_0452_fine_tuning_the_model",
+        "sec_0432_splitting_the_problem",
+        "sec_0113_universal_approximators",
+        "sec_0744_using_google_colab",
+        "sec_0743_closing_unused_instances",
+        "sec_0702_statistical_significance",
+        "sec_0008_optimization_algorithms",
+        "sec_0628_the_pokemon_dataset",
+        "sec_0070_generating_the_dataset"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00368",
+      "query": "How does Suppose that selective search compare against alternative approaches?",
+      "target_id": "sec_0476_fast_r_cnn",
+      "target_title": "Fast R-CNN",
+      "predictions": [
+        "sec_0328_beam_search",
+        "sec_0476_fast_r_cnn",
+        "sec_0327_exhaustive_search",
+        "sec_0477_faster_r_cnn",
+        "sec_0326_greedy_search",
+        "sec_0012_search",
+        "sec_0714_interpretations",
+        "sec_0715_properties_of_entropy",
+        "sec_0013_recommender_systems",
+        "sec_0375_gradient_descent_with_line_search"
+      ],
+      "target_rank": 2
+    },
+    {
+      "question_id": "stair_q_00374",
+      "query": "What happens when multiple outputchannels are specified?",
+      "target_id": "sec_0485_padding_strides_and_multiple_channel",
+      "target_title": "Padding, Strides, and Multiple Channels",
+      "predictions": [
+        "sec_0202_copying",
+        "sec_0148_concise_implementation",
+        "sec_0066_vectorization_for_speed",
+        "sec_0065_making_predictions_with_the_learned",
+        "sec_0485_padding_strides_and_multiple_channel",
+        "sec_0392_scalar_functions",
+        "sec_0418_improving_computation",
+        "sec_0439_network_initialization",
+        "sec_0681_covariance",
+        "sec_0680_marginal_distributions"
+      ],
+      "target_rank": 5
+    },
+    {
+      "question_id": "stair_q_00390",
+      "query": "What happens when setting the hyperparameter K to a smaller value?",
+      "target_id": "sec_0523_hierarchical_softmax",
+      "target_title": "Hierarchical Softmax",
+      "predictions": [
+        "sec_0523_hierarchical_softmax",
+        "sec_0327_exhaustive_search",
+        "sec_0672_from_discrete_to_continuous",
+        "sec_0661_a_note_on_mathematical_optimization",
+        "sec_0328_beam_search",
+        "sec_0148_concise_implementation",
+        "sec_0444_key_value_stores",
+        "sec_0474_prediction",
+        "sec_0069_biology",
+        "sec_0063_analytic_solution"
+      ],
+      "target_rank": 1
+    },
+    {
+      "question_id": "stair_q_00410",
+      "query": "How is Memory-based CF structured or applied?",
+      "target_id": "sec_0587_collaborative_filtering",
+      "target_title": "Collaborative Filtering",
+      "predictions": [
+        "sec_0587_collaborative_filtering",
+        "sec_0598_model",
+        "sec_0016_interacting_with_an_environment",
+        "sec_0432_splitting_the_problem",
+        "sec_0275_rnn_based_character_level_language_m",
+        "sec_0060_finding_the_usage_of_specific_functi",
+        "sec_0247_applying_batch_normalization_in_lene",
+        "sec_0269_markov_models_and_n_grams",
+        "sec_0422_memory",
+        "sec_0773_parameters"
+      ],
+      "target_rank": 1
+    },
+    {
+      "question_id": "stair_q_00416",
+      "query": "What motivates the design or use of user and item ids?",
+      "target_id": "sec_0596_evaluation_measures",
+      "target_title": "Evaluation Measures",
+      "predictions": [
+        "sec_0611_sequential_dataset_with_negative_sam",
+        "sec_0607_evaluator",
+        "sec_0595_model_implementation",
+        "sec_0596_evaluation_measures",
+        "sec_0594_the_matrix_factorization_model",
+        "sec_0602_bayesian_personalized_ranking_loss_a",
+        "sec_0609_model_architectures",
+        "sec_0593_loading_the_data",
+        "sec_0591_statistics_of_the_dataset",
+        "sec_0606_customized_dataset_with_negative_sam"
+      ],
+      "target_rank": 4
+    },
+    {
+      "question_id": "stair_q_00426",
+      "query": "What role does the items that a user play during computation or learning?",
+      "target_id": "sec_0607_evaluator",
+      "target_title": "Evaluator",
+      "predictions": [
+        "sec_0419_parallel_computation_on_gpus",
+        "sec_0606_customized_dataset_with_negative_sam",
+        "sec_0607_evaluator",
+        "sec_0602_bayesian_personalized_ranking_loss_a",
+        "sec_0594_the_matrix_factorization_model",
+        "sec_0611_sequential_dataset_with_negative_sam",
+        "sec_0598_model",
+        "sec_0590_getting_the_data",
+        "sec_0593_loading_the_data",
+        "sec_0013_recommender_systems"
+      ],
+      "target_rank": 3
+    },
+    {
+      "question_id": "stair_q_00439",
+      "query": "How does One of the benefits of this shift work?",
+      "target_id": "sec_0632_geometry_of_vectors",
+      "target_title": "Geometry of Vectors",
+      "predictions": [
+        "sec_0159_covariate_shift",
+        "sec_0632_geometry_of_vectors",
+        "sec_0176_fairness_accountability_and_transpar",
+        "sec_0432_splitting_the_problem",
+        "sec_0249_controversy",
+        "sec_0210_the_cross_correlation_operation",
+        "sec_0160_label_shift",
+        "sec_0161_concept_shift",
+        "sec_0169_concept_shift_correction",
+        "sec_0164_nonstationary_distributions"
+      ],
+      "target_rank": 2
+    },
+    {
+      "question_id": "stair_q_00442",
+      "query": "What specific behavior is exhibited by story in higher dimension?",
+      "target_id": "sec_0634_hyperplanes",
+      "target_title": "Hyperplanes",
+      "predictions": [
+        "sec_0634_hyperplanes",
+        "sec_0659_higher_dimensional_differentiation",
+        "sec_0004_a_motivating_example",
+        "sec_0219_multiple_output_channels",
+        "sec_0060_finding_the_usage_of_specific_functi",
+        "sec_0648_behavior_on_random_data",
+        "sec_0594_the_matrix_factorization_model",
+        "sec_0018_roots",
+        "sec_0647_eigenvectors_as_long_term_behavior",
+        "sec_0059_finding_all_the_functions_and_classe"
+      ],
+      "target_rank": 1
+    },
+    {
+      "question_id": "stair_q_00453",
+      "query": "What motivates the design or use of positive second derivative?",
+      "target_id": "sec_0657_higher_order_derivatives",
+      "target_title": "Higher Order Derivatives",
+      "predictions": [
+        "sec_0657_higher_order_derivatives",
+        "sec_0148_concise_implementation",
+        "sec_0063_analytic_solution",
+        "sec_0064_minibatch_stochastic_gradient_descen",
+        "sec_0432_splitting_the_problem",
+        "sec_0358_saddle_points",
+        "sec_0702_statistical_significance",
+        "sec_0021_characteristics",
+        "sec_0394_preconditioning",
+        "sec_0114_relu_function"
+      ],
+      "target_rank": 1
+    },
+    {
+      "question_id": "stair_q_00463",
+      "query": "What specific behavior is exhibited by Letussee at least one example wewill make?",
+      "target_id": "sec_0671_change_of_variables_in_multiple_inte",
+      "target_title": "Change of Variables in Multiple Integrals",
+      "predictions": [
+        "sec_0018_roots",
+        "sec_0092_entropy",
+        "sec_0093_surprisal",
+        "sec_0094_cross_entropy_revisited",
+        "sec_0367_penalties",
+        "sec_0704_test_statistic",
+        "sec_0705_p_value",
+        "sec_0706_one_side_test_and_two_sided_test",
+        "sec_0707_general_steps_of_hypothesis_testing",
+        "sec_0422_memory"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00468",
+      "query": "What is meant by summary statistics?",
+      "target_id": "sec_0674_cumulative_distribution_functions",
+      "target_title": "Cumulative Distribution Functions",
+      "predictions": [
+        "sec_0710_a_gaussian_example",
+        "sec_0249_controversy",
+        "sec_0536_skip_gram_with_global_corpus_statist",
+        "sec_0069_biology",
+        "sec_0421_computers",
+        "sec_0702_statistical_significance",
+        "sec_0703_statistical_power",
+        "sec_0699_variance_and_standard_deviation",
+        "sec_0701_evaluating_estimators_in_code",
+        "sec_0700_the_bias_variance_trade_off"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00475",
+      "query": "What key property holds for Thesecond one?",
+      "target_id": "sec_0676_variances",
+      "target_title": "Variances",
+      "predictions": [
+        "sec_0005_data",
+        "sec_0355_training",
+        "sec_0266_vocabulary",
+        "sec_0444_key_value_stores",
+        "sec_0052_joint_probability",
+        "sec_0053_conditional_probability",
+        "sec_0054_bayes_theorem",
+        "sec_0366_lagrangian",
+        "sec_0523_hierarchical_softmax",
+        "sec_0739_connecting_to_the_instance"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00477",
+      "query": "What happens when interpreting these values?",
+      "target_id": "sec_0677_standard_deviations",
+      "target_title": "Standard Deviations",
+      "predictions": [
+        "sec_0677_standard_deviations",
+        "sec_0148_concise_implementation",
+        "sec_0152_training_neural_networks",
+        "sec_0016_interacting_with_an_environment",
+        "sec_0392_scalar_functions",
+        "sec_0087_softmax_operation",
+        "sec_0681_covariance",
+        "sec_0086_parameterization_cost_of_fully_conne",
+        "sec_0202_copying",
+        "sec_0418_improving_computation"
+      ],
+      "target_rank": 1
+    },
+    {
+      "question_id": "stair_q_00480",
+      "query": "Why is Tosee how this statement important in this context?",
+      "target_id": "sec_0677_standard_deviations",
+      "target_title": "Standard Deviations",
+      "predictions": [
+        "sec_0677_standard_deviations",
+        "sec_0665_a_little_matrix_calculus",
+        "sec_0249_controversy",
+        "sec_0379_stochastic_gradients_and_finite_samp",
+        "sec_0406_toy_problem",
+        "sec_0671_change_of_variables_in_multiple_inte",
+        "sec_0060_finding_the_usage_of_specific_functi",
+        "sec_0650_an_observation",
+        "sec_0407_schedulers",
+        "sec_0649_relating_back_to_eigenvectors"
+      ],
+      "target_rank": 1
+    },
+    {
+      "question_id": "stair_q_00485",
+      "query": "What key property holds for Joint Density Functions The above?",
+      "target_id": "sec_0680_marginal_distributions",
+      "target_title": "Marginal Distributions",
+      "predictions": [
+        "sec_0679_joint_density_functions",
+        "sec_0052_joint_probability",
+        "sec_0053_conditional_probability",
+        "sec_0054_bayes_theorem",
+        "sec_0680_marginal_distributions",
+        "sec_0673_probability_density_functions",
+        "sec_0366_lagrangian",
+        "sec_0340_scaled_dot_product_attention",
+        "sec_0717_conditional_entropy",
+        "sec_0005_data"
+      ],
+      "target_rank": 5
+    },
+    {
+      "question_id": "stair_q_00495",
+      "query": "What motivates the design or use of customized transformation?",
+      "target_id": "sec_0693_optical_character_recognition",
+      "target_title": "Optical Character Recognition",
+      "predictions": [
+        "sec_0693_optical_character_recognition",
+        "sec_0061_linear_model",
+        "sec_0330_queries_keys_and_values",
+        "sec_0544_from_context_independent_to_context",
+        "sec_0320_encoder",
+        "sec_0021_characteristics",
+        "sec_0432_splitting_the_problem",
+        "sec_0350_model",
+        "sec_0148_concise_implementation",
+        "sec_0647_eigenvectors_as_long_term_behavior"
+      ],
+      "target_rank": 1
+    },
+    {
+      "question_id": "stair_q_00508",
+      "query": "How does the null hypothesis compare against alternative approaches?",
+      "target_id": "sec_0704_test_statistic",
+      "target_title": "Test Statistic",
+      "predictions": [
+        "sec_0707_general_steps_of_hypothesis_testing",
+        "sec_0704_test_statistic",
+        "sec_0705_p_value",
+        "sec_0706_one_side_test_and_two_sided_test",
+        "sec_0708_definition",
+        "sec_0709_interpretation",
+        "sec_0702_statistical_significance",
+        "sec_0703_statistical_power",
+        "sec_0573_comparing",
+        "sec_0602_bayesian_personalized_ranking_loss_a"
+      ],
+      "target_rank": 2
+    },
+    {
+      "question_id": "stair_q_00510",
+      "query": "What does Different choices of test statistic do?",
+      "target_id": "sec_0704_test_statistic",
+      "target_title": "Test Statistic",
+      "predictions": [
+        "sec_0704_test_statistic",
+        "sec_0707_general_steps_of_hypothesis_testing",
+        "sec_0705_p_value",
+        "sec_0706_one_side_test_and_two_sided_test",
+        "sec_0708_definition",
+        "sec_0709_interpretation",
+        "sec_0432_splitting_the_problem",
+        "sec_0386_an_ill_conditioned_problem",
+        "sec_0239_inception_blocks",
+        "sec_0452_fine_tuning_the_model"
+      ],
+      "target_rank": 1
+    },
+    {
+      "question_id": "stair_q_00512",
+      "query": "How does number of samples needed work?",
+      "target_id": "sec_0704_test_statistic",
+      "target_title": "Test Statistic",
+      "predictions": [
+        "sec_0703_statistical_power",
+        "sec_0158_beyond",
+        "sec_0707_general_steps_of_hypothesis_testing",
+        "sec_0704_test_statistic",
+        "sec_0705_p_value",
+        "sec_0706_one_side_test_and_two_sided_test",
+        "sec_0432_splitting_the_problem",
+        "sec_0685_maximum_likelihood_for_continuous_va",
+        "sec_0710_a_gaussian_example",
+        "sec_0628_the_pokemon_dataset"
+      ],
+      "target_rank": 4
+    },
+    {
+      "question_id": "stair_q_00516",
+      "query": "What trade-offs are associated with Anexample inthiscase?",
+      "target_id": "sec_0705_p_value",
+      "target_title": "p-value",
+      "predictions": [
+        "sec_0519_self_supervised_word2vec",
+        "sec_0642_an_example",
+        "sec_0700_the_bias_variance_trade_off",
+        "sec_0650_an_observation",
+        "sec_0649_relating_back_to_eigenvectors",
+        "sec_0702_statistical_significance",
+        "sec_0616_2_way_factorization_machines",
+        "sec_0096_reading_the_dataset",
+        "sec_0745_selecting_servers",
+        "sec_0134_norms_and_weight_decay"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00520",
+      "query": "Why is the null hypothesis important in this context?",
+      "target_id": "sec_0706_one_side_test_and_two_sided_test",
+      "target_title": "One-side Test and Two-sided Test",
+      "predictions": [
+        "sec_0702_statistical_significance",
+        "sec_0703_statistical_power",
+        "sec_0708_definition",
+        "sec_0709_interpretation",
+        "sec_0707_general_steps_of_hypothesis_testing",
+        "sec_0704_test_statistic",
+        "sec_0705_p_value",
+        "sec_0706_one_side_test_and_two_sided_test",
+        "sec_0570_defining_a_class_for_loading_the_dat",
+        "sec_0665_a_little_matrix_calculus"
+      ],
+      "target_rank": 8
+    },
+    {
+      "question_id": "stair_q_00525",
+      "query": "What specific behavior is exhibited by the null hypothesis?",
+      "target_id": "sec_0707_general_steps_of_hypothesis_testing",
+      "target_title": "General Steps of Hypothesis Testing",
+      "predictions": [
+        "sec_0702_statistical_significance",
+        "sec_0707_general_steps_of_hypothesis_testing",
+        "sec_0704_test_statistic",
+        "sec_0705_p_value",
+        "sec_0706_one_side_test_and_two_sided_test",
+        "sec_0703_statistical_power",
+        "sec_0708_definition",
+        "sec_0709_interpretation",
+        "sec_0647_eigenvectors_as_long_term_behavior",
+        "sec_0570_defining_a_class_for_loading_the_dat"
+      ],
+      "target_rank": 2
+    },
+    {
+      "question_id": "stair_q_00528",
+      "query": "How does hypothesis test compare against alternative approaches?",
+      "target_id": "sec_0708_definition",
+      "target_title": "Definition",
+      "predictions": [
+        "sec_0707_general_steps_of_hypothesis_testing",
+        "sec_0704_test_statistic",
+        "sec_0705_p_value",
+        "sec_0706_one_side_test_and_two_sided_test",
+        "sec_0708_definition",
+        "sec_0709_interpretation",
+        "sec_0702_statistical_significance",
+        "sec_0570_defining_a_class_for_loading_the_dat",
+        "sec_0578_training_and_evaluating_the_model",
+        "sec_0579_using_the_model"
+      ],
+      "target_rank": 5
+    },
+    {
+      "question_id": "stair_q_00531",
+      "query": "How does Anin-depth discussion of these points work?",
+      "target_id": "sec_0708_definition",
+      "target_title": "Definition",
+      "predictions": [
+        "sec_0421_computers",
+        "sec_0632_geometry_of_vectors",
+        "sec_0367_penalties",
+        "sec_0385_leaky_averages",
+        "sec_0361_convex_functions",
+        "sec_0669_a_comment_on_sign_conventions",
+        "sec_0432_splitting_the_problem",
+        "sec_0395_the_algorithm",
+        "sec_0001_preface",
+        "sec_0358_saddle_points"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00534",
+      "query": "Why is useful important in this context?",
+      "target_id": "sec_0709_interpretation",
+      "target_title": "Interpretation",
+      "predictions": [
+        "sec_0650_an_observation",
+        "sec_0649_relating_back_to_eigenvectors",
+        "sec_0379_stochastic_gradients_and_finite_samp",
+        "sec_0249_controversy",
+        "sec_0665_a_little_matrix_calculus",
+        "sec_0124_model_complexity",
+        "sec_0647_eigenvectors_as_long_term_behavior",
+        "sec_0648_behavior_on_random_data",
+        "sec_0055_marginalization",
+        "sec_0056_independence"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00544",
+      "query": "How is Assumethat our neural network structured or applied?",
+      "target_id": "sec_0727_cross_entropy_as_an_objective_functi",
+      "target_title": "Cross-Entropy as An Objective Function of Multi-class Classification",
+      "predictions": [
+        "sec_0151_backpropagation",
+        "sec_0150_computational_graph_of_forward_propa",
+        "sec_0080_initializing_model_parameters",
+        "sec_0081_defining_the_loss_function",
+        "sec_0082_defining_the_optimization_algorithm",
+        "sec_0016_interacting_with_an_environment",
+        "sec_0100_defining_the_softmax_operation",
+        "sec_0068_neural_network_diagram",
+        "sec_0269_markov_models_and_n_grams",
+        "sec_0144_dropout_in_practice"
+      ],
+      "target_rank": null
+    },
+    {
+      "question_id": "stair_q_00554",
+      "query": "How does Make sure that your local copy function conceptually?",
+      "target_id": "sec_0750_installing_git",
+      "target_title": "Installing Git",
+      "predictions": [
+        "sec_0750_installing_git",
+        "sec_0752_cloning_the_repository",
+        "sec_0751_logging_in_to_github",
+        "sec_0745_selecting_servers",
+        "sec_0010_classification",
+        "sec_0202_copying",
+        "sec_0753_editing_the_book_and_push",
+        "sec_0118_activation_function",
+        "sec_0744_using_google_colab",
+        "sec_0743_closing_unused_instances"
+      ],
+      "target_rank": 1
+    }
+  ]
+}
